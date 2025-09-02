@@ -1,0 +1,57 @@
+site_name: My Docs
+site_author: Javier
+site_description: 'Este es mi sitio de documentación y blog sobre desarrollo web, DevOps y tecnología.'
+
+theme:
+  name: material # Define el tema principal.
+  features:
+    - navigation.tabs # Organiza las secciones principales de tu sitio en pestañas en la parte superior.
+    - navigation.sections
+    - navigation.indexes
+    - toc.integrate
+    - content.code.copy # Agrega un botón para copiar los bloques de código, lo que es super útil para los usuarios.
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: light blue
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: black
+      accent: blue
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Cambiar a modo claro
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+plugins:
+  - search # Habilita la barra de búsqueda en el sitio.
+  - tags   # Permite organizar tus posts y páginas con etiquetas.
+  - blog:  # Activa el plugin de blog, lo que te permite escribir posts y que se muestren en la sección de blog
+      post_url_format: '{year}/{month}/{day}/{slug}'
+      post_date_format: full
+      # Puedes agregar más configuraciones del blog si las necesitas
+
+nav:                                                            # structura de ejemplo.
+  - Inicio: index.md                                            # structura de ejemplo.
+  - Documentación:                                              # structura de ejemplo.
+      - 'Proyectos Docker': 'docker-proyectos.md'               # structura de ejemplo.  
+      - 'Instalación en Linux': 'docker-instalacion-linux.md'   # structura de ejemplo.
+      - 'Despliegue a la Nube': 'docker-despliegue.md'          # structura de ejemplo.
+  - Blog: blog/                                                 # structura de ejemplo.
+  - Contacto: contact.md                                        # structura de ejemplo.
+  - Acerca de: about.md                                         # structura de ejemplo.
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/
